@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Books Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f0f0;
+      margin: 0;
+      padding: 20px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 40px;
+    }
+
+    .book-row {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-bottom: 40px;
+    }
+
+    .book-card {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 250px;
+      padding: 15px;
+      transition: transform 0.2s;
+      cursor: pointer;
+    }
+
+    .book-card:hover {
+      transform: scale(1.05);
+    }
+
+    .book-image {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 5px;
+    }
+
+    .book-title {
+      font-size: 18px;
+      margin: 15px 0 10px;
+      font-weight: bold;
+    }
+
+    .book-price {
+      font-size: 16px;
+      margin-top: 8px;
+    }
+
+    .book-price s {
+      color: #888;
+      margin-right: 8px;
+    }
+
+    .real-price {
+      color: green;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Available Books</h1>
+
+<!-- Row 1 -->
+<div class="book-row">
+  <div class="book-card">
+    <a href="https://www.amazon.in/Cloud-Computing-Beginners-Rajasmita-Panda/dp/9358406313" target="_blank">
+      <img src="beginer.webp" class="book-image" alt="The Cloud Beginner">
+    </a>
+    <div class="book-title">The Cloud Beginner</div>
+    <div class="book-price"><s>₹499</s> <span class="real-price">₹399</span></div>
+  </div>
+
+  <div class="book-card">
+    <a href="https://www.amazon.in/Mastering-AWS-Cloud-Professionals-Architecting/dp/9365898447" target="_blank">
+      <img src="aws.webp" class="book-image" alt="Mastering AWS">
+    </a>
+    <div class="book-title">Mastering AWS</div>
+    <div class="book-price"><s>₹599</s> <span class="real-price">₹449</span></div>
+  </div>
+
+  <div class="book-card" onclick="alert('Sorry, this book is currently unavailable.')">
+    <img src="css.webp" class="book-image" alt="HTML & CSS Guide">
+    <div class="book-title">HTML & CSS Guide</div>
+    <div class="book-price"><s>₹399</s> <span class="real-price">₹299</span></div>
+  </div>
+</div>
+
+<!-- Row 2 -->
+<div class="book-row">
+  <div class="book-card">
+    <a href="https://www.amazon.in/DevOps-Open-Shift-Cloud-Deployments/dp/9352136349" target="_blank">
+      <img src="devops.webp" class="book-image" alt="DevOps Made Easy">
+    </a>
+    <div class="book-title">DevOps Made Easy</div>
+    <div class="book-price"><s>₹499</s> <span class="real-price">₹399</span></div>
+  </div>
+
+  <div class="book-card">
+    <a href="https://www.amazon.in/Docker-Beginners-Ultimate-Step-Step/dp/180149049X" target="_blank">
+      <img src="docker.webp" class="book-image" alt="Docker for Beginners">
+    </a>
+    <div class="book-title">Docker for Beginners</div>
+    <div class="book-price"><s>₹499</s> <span class="real-price">₹399</span></div>
+  </div>
+
+  <div class="book-card">
+    <a href="https://www.amazon.in/Modern-Full-Stack-React-Projects-maintain/dp/1837637954" target="_blank">
+      <img src="project.webp" class="book-image" alt="Full Stack Projects">
+    </a>
+    <div class="book-title">Full Stack Projects</div>
+    <div class="book-price"><s>₹549</s> <span class="real-price">₹429</span></div>
+  </div>
+</div>
+
+</body>
+</html>

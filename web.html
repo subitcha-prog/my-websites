@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login to Continue</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('subitcha.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 60px;
+      font-size: 32px;
+      font-weight: bold;
+      color: rgb(218, 13, 13);
+      text-shadow: 1px 1px 2px white;
+    }
+
+    #form-box {
+      width: 320px;
+      margin: 30px auto;
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.7);
+      border: 2px solid rgba(255, 255, 255, 0.5);
+      border-radius: 10px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 15px rgba(184, 23, 23, 0.4);
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #222;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    input[type="checkbox"] {
+      width: auto;
+      margin-right: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: yellow;
+      font-weight: bold;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ffdb4d;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>login to continue</h2>
+
+  <div id="form-box">
+    <form id="loginForm">
+      <label>name</label>
+      <input type="text" placeholder="enter your name" required>
+
+      <label>email</label>
+      <input type="email" placeholder="enter your email" required>
+
+      <label>password</label>
+      <input type="password" placeholder="enter your password" required>
+
+      <label>city</label>
+      <select required>
+        <option value="">--choose--</option>
+        <option>Vellore</option>
+        <option>Villupuram</option>
+        <option>Chennai</option>
+        <option>Ranipet</option>
+        <option>Trichy</option>
+      </select>
+
+      <label>
+        <input type="checkbox" required> accept terms and conditions
+      </label>
+
+      <button type="submit">login</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      window.location.href = "sign.html";
+    });
+  </script>
+
+</body>
+</html>
